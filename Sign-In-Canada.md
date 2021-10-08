@@ -1,5 +1,3 @@
-# Sign In Canada
-
 Sign In Canada will ensure continuity of service for current clients of online service and advance the authentication solution to support the digital service strategy and digital identity initiatives (OneGC vision).
 
 The new service will establish a common acceptance platform which will accept the traditional credentials in use today (Banks and GCKey), and will enable the acceptance of trusted digital identities from provinces and territories (MyAlberta) which comply with the Pan-Canadian Trust Framework. This will position the GC to take advantage of future technologies (e.g. digital wallets, mobileConnect, etc.) and service evolution with the ability to adapt existing network architectures, endpoints and protocols, as new technology becomes available.
