@@ -4,6 +4,11 @@
 
 ## Technologies
 
-## Code repositories
+* Gluu
+* Couchbase
+* AWS Cognito
+* AWS Lambda
+* AWS CDK
+* AWS CloudFormation
 
 
