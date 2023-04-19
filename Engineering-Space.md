@@ -1,14 +1,21 @@
 ## Reading materials
 * [What is the Sign In Canada Platform?](https://connect.canada.ca/en/discover/index.html)
+* [ICAM](https://www.cyber.gc.ca/en/identity-credential-and-access-management-icam-itsap30018)
+* [User authentication guidance for information technology systems](https://www.cyber.gc.ca/en/guidance/user-authentication-guidance-information-technology-systems-itsp30031-v3)
+* [CIAM private sector](https://www.pingidentity.com/en/resources/blog/post/what-is-customer-identity-and-access-management-ciam.html)
 * [OpendID Connect](https://openid.net/connect/)
+* [SAML](https://wiki.oasis-open.org/security/FrontPage)
+
 
 ## Technologies
 
-* Gluu
-* Couchbase
-* AWS Cognito
+* [Gluu](https://gluu.org/)
+* [Gluu Passport](https://github.com/sign-in-canada/gluu-passport/) (based on NodeJs, PassportJs, and Express)
+* [Couchbase](https://www.couchbase.com/)
+* [AWS Cognito](https://aws.amazon.com/cognito/)
 * AWS Lambda
 * AWS CDK
 * AWS CloudFormation
+* [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/) ([Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview?tabs=net) and [Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview))
 
 
