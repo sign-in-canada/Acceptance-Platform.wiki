@@ -1,10 +1,12 @@
 ## Reading materials
 * [What is the Sign In Canada Platform?](https://connect.canada.ca/en/discover/index.html)
-* [ICAM](https://www.cyber.gc.ca/en/identity-credential-and-access-management-icam-itsap30018)
+* [GC ICAM](https://canada-ca.github.io/gc-icam_gija-gc/docs/icam_framework-en.pdf)
+* [Another summary of GC ICAM](https://www.cyber.gc.ca/en/identity-credential-and-access-management-icam-itsap30018)
 * [User authentication guidance for information technology systems](https://www.cyber.gc.ca/en/guidance/user-authentication-guidance-information-technology-systems-itsp30031-v3)
 * [CIAM private sector](https://www.pingidentity.com/en/resources/blog/post/what-is-customer-identity-and-access-management-ciam.html)
 * [OpendID Connect](https://openid.net/connect/)
 * [SAML](https://wiki.oasis-open.org/security/FrontPage)
+* [CATS](https://canada-ca.github.io/CATS-STAE/)
 
 
 ## Technologies
