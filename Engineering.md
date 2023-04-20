@@ -16,8 +16,11 @@
 * [Couchbase](https://www.couchbase.com/)
 * [AWS Cognito](https://aws.amazon.com/cognito/)
 * AWS Lambda
-* AWS CDK
+* [AWS CDK](https://docs.aws.amazon.com/cdk/v2/guide/home.html)
 * AWS CloudFormation
 * [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/) ([Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview?tabs=net) and [Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview))
 
+### Libraries
+* [MobX](https://mobx.js.org/README.html)
+* [Typescript](https://www.typescriptlang.org/)
 
