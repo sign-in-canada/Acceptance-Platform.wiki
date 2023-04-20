@@ -21,6 +21,7 @@
 * [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/) ([Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview?tabs=net) and [Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview))
 
 ### Libraries
+* [React](https://react.dev/)
 * [MobX](https://mobx.js.org/README.html)
 * [Typescript](https://www.typescriptlang.org/)
 
