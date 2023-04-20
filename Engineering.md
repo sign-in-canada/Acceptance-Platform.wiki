@@ -1,6 +1,6 @@
 ## Reading materials
 * [What is the Sign In Canada Platform?](https://connect.canada.ca/en/discover/index.html)
-* [GC ICAM framework](https://canada-ca.github.io/gc-icam_gija-gc/docs/icam_framework-en.pdf)
+* [GC ICAM framework](https://canada-ca.github.io/gc-icam_gija-gc/docs/icam_framework-en.pdf) - [interactive map](https://canada-ca.github.io/gc-icam_gija-gc/en)
 * [GC ICAM security guidance](https://www.cyber.gc.ca/en/identity-credential-and-access-management-icam-itsap30018)
 * [User authentication guidance for information technology systems](https://www.cyber.gc.ca/en/guidance/user-authentication-guidance-information-technology-systems-itsp30031-v3)
 * [CIAM private sector](https://www.pingidentity.com/en/resources/blog/post/what-is-customer-identity-and-access-management-ciam.html)
