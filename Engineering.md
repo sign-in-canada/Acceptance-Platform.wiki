@@ -23,5 +23,6 @@
 ### Libraries
 * [React](https://react.dev/)
 * [MobX](https://mobx.js.org/README.html)
+* [Jest](https://jestjs.io/)
 * [Typescript](https://www.typescriptlang.org/)
 
