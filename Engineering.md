@@ -7,6 +7,7 @@
 * [OpendID Connect](https://openid.net/connect/)
 * [SAML](https://wiki.oasis-open.org/security/FrontPage)
 * [CATS](https://canada-ca.github.io/CATS-STAE/)
+* [WebAuth](https://www.w3.org/TR/webauthn-2/)
 
 
 ## Technologies
