@@ -27,3 +27,14 @@
 * [Jest](https://jestjs.io/)
 * [Typescript](https://www.typescriptlang.org/)
 
+### Accesses
+* AWS https://ocio.awsapps.com/start#/ 
+* Github 
+* Sharepoint
+* SIC mailing lists
+* TBS -pc account
+* Azure DevOps
+* Miro
+* Slack
+
+
