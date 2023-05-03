@@ -1,4 +1,4 @@
-# First, a bit of review
+# Overview
 
 The Security Assessment and Authorization (SA&A) framework used by the Government of Canada is a process to assess the security risks associated with IT systems and applications used by the government, and to ensure that appropriate security controls are in place to protect against those risks.
 
