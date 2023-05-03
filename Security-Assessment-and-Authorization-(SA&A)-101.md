@@ -36,7 +36,7 @@ When assessing the security risk associated with changes to an IT system or appl
 
 # What risk scoring system do we use?
 
-There are several risk scoring systems that can be used to assess the security risks associated with changes to an IT system or application. Here are a few examples:
+We haven't picked up one yet. There are several risk scoring systems that can be used to assess the security risks associated with changes to an IT system or application. Here are a few examples:
 
 1. Common Vulnerability Scoring System (CVSS): This is a widely used system for assessing the severity of vulnerabilities in IT systems and applications. The CVSS scores vulnerabilities on a scale of 0 to 10, with higher scores indicating more severe vulnerabilities.
 2. National Institute of Standards and Technology (NIST) Risk Management Framework: This framework provides a structured approach to risk management that includes risk assessment, risk mitigation, and risk monitoring. It uses a risk scoring system that takes into account the likelihood and impact of potential security incidents.
