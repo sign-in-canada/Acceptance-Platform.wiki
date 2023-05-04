@@ -12,14 +12,18 @@
 
 ## Technologies
 
+### v1
 * [Gluu](https://gluu.org/)
 * [Gluu Passport](https://github.com/sign-in-canada/gluu-passport/) (based on NodeJs, PassportJs, and Express)
 * [Couchbase](https://www.couchbase.com/)
+* [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/) ([Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview?tabs=net) and [Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview))
+
+### new sign-in solution (gckey 2.0)
 * [AWS Cognito](https://aws.amazon.com/cognito/)
 * AWS Lambda
 * [AWS CDK](https://docs.aws.amazon.com/cdk/v2/guide/home.html)
 * AWS CloudFormation
-* [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/) ([Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview?tabs=net) and [Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview))
+
 
 ### Libraries
 * [React](https://react.dev/)
@@ -37,4 +41,9 @@
 * Miro
 * Slack
 
+## Who to meet
 
+* Doug Harris (Tech Lead and ICAM expert)
+* Zeina Matta (Senior Security Analyst)
+* Stephen Yates, Director of product
+* Xiaopu Fung, Director of product Design
