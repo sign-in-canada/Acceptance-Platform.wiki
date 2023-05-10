@@ -35,7 +35,7 @@
 * AWS https://ocio.awsapps.com/start#/ 
 * Github 
 * Sharepoint
-* SIC mailing lists
+* SIC mailing lists: [Signin-AuthentiCanada-Ops@tbs-sct.gc.ca](mailto:Signin-AuthentiCanada-Ops@tbs-sct.gc.ca) and SICT@tbs-sct.gc.ca
 * TBS -pc account
 * Azure DevOps
 * Miro
