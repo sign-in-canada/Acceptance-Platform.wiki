@@ -18,12 +18,10 @@
 * [Couchbase](https://www.couchbase.com/)
 * [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/) ([Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview?tabs=net) and [Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview))
 
-### new sign-in solution (gckey 2.0)
-* [AWS Cognito](https://aws.amazon.com/cognito/)
-* AWS Lambda
-* [AWS CDK](https://docs.aws.amazon.com/cdk/v2/guide/home.html)
-* AWS CloudFormation
-
+### v2
+* running in AWS
+* 
+TBC
 
 ### Libraries
 * [React](https://react.dev/)
@@ -32,7 +30,7 @@
 * [Typescript](https://www.typescriptlang.org/)
 
 ## Accesses
-* AWS https://ocio.awsapps.com/start#/ 
+* AWS OCIO ASEA https://ocio.awsapps.com/start#/ 
 * Github 
 * Sharepoint
 * SIC mailing lists: [Signin-AuthentiCanada-Ops@tbs-sct.gc.ca](mailto:Signin-AuthentiCanada-Ops@tbs-sct.gc.ca) and SICT@tbs-sct.gc.ca
