@@ -38,6 +38,8 @@ TBC
 * Azure DevOps
 * Miro
 * Slack
+* MS Teams chat
+* OCIO DL
 
 ## Who to meet
 
