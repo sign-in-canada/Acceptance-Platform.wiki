@@ -18,19 +18,8 @@
 * [Couchbase](https://www.couchbase.com/)
 * [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/) ([Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview?tabs=net) and [Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview))
 
-### v2
-* running in AWS
-* 
-TBC
-
-### Libraries
-* [React](https://react.dev/)
-* [MobX](https://mobx.js.org/README.html)
-* [Jest](https://jestjs.io/)
-* [Typescript](https://www.typescriptlang.org/)
 
 ## Accesses
-* AWS OCIO ASEA https://ocio.awsapps.com/start#/ 
 * Github 
 * Sharepoint
 * SIC mailing lists: [Signin-AuthentiCanada-Ops@tbs-sct.gc.ca](mailto:Signin-AuthentiCanada-Ops@tbs-sct.gc.ca) and SICT@tbs-sct.gc.ca
