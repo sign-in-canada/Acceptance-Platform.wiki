@@ -34,7 +34,7 @@ TBC
 * Github 
 * Sharepoint
 * SIC mailing lists: [Signin-AuthentiCanada-Ops@tbs-sct.gc.ca](mailto:Signin-AuthentiCanada-Ops@tbs-sct.gc.ca) and SICT@tbs-sct.gc.ca
-* TBS -pc account
+* TBS -pc account (to manage our [Azure subscription](https://techcommunity.microsoft.com/t5/azure/understanding-azure-account-subscription-and-directory/m-p/34800))
 * Azure DevOps
 * Miro
 * Slack
@@ -46,4 +46,14 @@ TBC
 * Doug Harris (Tech Lead and ICAM expert)
 * Zeina Matta (Senior Security Analyst)
 * Stephen Yates, Director of product
-* Xiaopu Fung, Director of product Design
+* Xiaopu Fung, Director of product design/research
+* Michael G, Director of policy
+* Ashley, Director of product design/research
+
+## How to start developing
+- Launch a dev environment using [DevTest Labs](https://azure.microsoft.com/en-ca/products/devtest-lab)
+- Update network security group to add your personal IP address with port 22 connectivity i.e. SSH
+- Connect to host in VS Code
+- Edit files and test
+- Have a local git repo and copy the changes to it if a new build needs to be created
+
