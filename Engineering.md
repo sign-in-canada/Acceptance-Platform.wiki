@@ -42,6 +42,7 @@
 ## How to start developing
 - Launch a dev environment using [DevTest Labs](https://azure.microsoft.com/en-ca/products/devtest-lab)
 - Update network security group to add your personal IP address with port 22 connectivity i.e. SSH
+- Install Remote Host extension for VS Code. Add this line: `LocalForward  18091 127.0.0.1:18091`
 - Connect to host in VS Code
 - Edit files and test
 - Have a local git repo and copy the changes to it if a new build needs to be created
