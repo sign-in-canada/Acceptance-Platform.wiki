@@ -47,3 +47,4 @@
 - Edit files and test
 - Have a local git repo and copy the changes to it if a new build needs to be created
 
+To access your local Couchbase goto https://localhost:18091/ui/index.html `Administrator` pw: `ASK US`
