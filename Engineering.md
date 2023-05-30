@@ -47,4 +47,5 @@
 - Edit files and test
 - Have a local git repo and copy the changes to it if a new build needs to be created
 
-To access your local Couchbase goto https://localhost:18091/ui/index.html `Administrator` pw: `ASK US`
+To access your local Couchbase goto https://localhost:18091/ui/index.html user:`Administrator` pw: `ASK US`
+To access the Gluu console goto https://dev3-auth.id.alpha.canada.ca/ user: `admin` pw: ASK
