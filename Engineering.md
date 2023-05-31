@@ -49,3 +49,11 @@
 
 To access your local Couchbase goto https://localhost:18091/ui/index.html user:`Administrator` pw: `ASK US`
 To access the Gluu console goto https://dev3-auth.id.alpha.canada.ca/ user: `admin` pw: ASK
+
+### To deploy a new build
+
+* You'll need to start the VM from the Azure portal
+* sudo to root
+* edit /opt/staging/install.params and update the version number (latest is 1.4.35)
+* run /opt/staging/install.sh
+* When it's done, update the file permissions so your VSCode can make changes: `chmod -R o+w /opt/gluu-server/opt/gluu/jetty/oxauth/custom`
