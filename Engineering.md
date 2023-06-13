@@ -17,6 +17,8 @@
 * [Gluu Passport](https://github.com/sign-in-canada/gluu-passport/) (based on NodeJs, PassportJs, and Express)
 * [Couchbase](https://www.couchbase.com/)
 * [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/) ([Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview?tabs=net) and [Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview))
+* Azure DevOps (CI/CD pipeline)
+* Azure TBS IMTD tenant 
 
 
 ## Accesses
