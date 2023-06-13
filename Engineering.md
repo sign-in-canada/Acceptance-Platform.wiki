@@ -38,8 +38,8 @@
 * Zeina Matta (Senior Security Analyst)
 * Stephen Yates, Director of product
 * Xiaopu Fung, Director of product design/research
-* Michael G, Director of policy
-* Ashley, Director of product design/research
+* Michael Goit, Director of policy
+* Ashley Belanger, Director of product design/research
 
 ## How to start developing
 - Launch a dev environment using [DevTest Labs](https://azure.microsoft.com/en-ca/products/devtest-lab)
