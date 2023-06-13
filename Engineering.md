@@ -22,8 +22,8 @@
 
 
 ## Accesses
-* Github 
-* Sharepoint
+* Github - https://github.com/sign-in-canada/
+* Team Sharepoint - https://056gc.sharepoint.com/sites/DigitalIdentity-Identitnumrique
 * SIC mailing lists: [Signin-AuthentiCanada-Ops@tbs-sct.gc.ca](mailto:Signin-AuthentiCanada-Ops@tbs-sct.gc.ca) and SICT@tbs-sct.gc.ca
 * TBS -pc account (to manage our [Azure subscription](https://techcommunity.microsoft.com/t5/azure/understanding-azure-account-subscription-and-directory/m-p/34800))
 * Azure DevOps
