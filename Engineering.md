@@ -10,7 +10,7 @@
 * [WebAuth](https://www.w3.org/TR/webauthn-2/)
 
 
-## Technologies
+## Technologies of this solution (on maintenance mode)
 
 ### v1
 * [Gluu](https://gluu.org/)
@@ -32,14 +32,6 @@
 * MS Teams chat
 * OCIO DL
 
-## Who to meet
-
-* Doug Harris (Tech Lead and ICAM expert)
-* Zeina Matta (Senior Security Analyst)
-* Stephen Yates, Director of product
-* Xiaopu Fung, Director of product design/research
-* Michael Goit, Director of policy
-* Ashley Belanger, Director of product design/research
 
 ## How to start developing
 - Launch a dev environment using [DevTest Labs](https://azure.microsoft.com/en-ca/products/devtest-lab)
@@ -59,3 +51,7 @@ To access the Gluu console goto https://dev3-auth.id.alpha.canada.ca/ user: `adm
 * edit /opt/staging/install.params and update the version number (latest is 1.4.35)
 * run /opt/staging/install.sh
 * When it's done, update the file permissions so your VSCode can make changes: `chmod -R o+w /opt/gluu-server/opt/gluu/jetty/oxauth/custom`
+
+### How we use TBS IMTD Azure
+
+There is a IMTD Azure Global Enrollment Account/Subscription, most of their production workloads run under TBS Global. We managed to have our own subscription for Lab/Dev called TBS-DigID-Dev. All those subscriptions have stringent deployment policies. 
