@@ -20,19 +20,6 @@
 * Azure DevOps (CI/CD pipeline)
 * Azure TBS IMTD tenant 
 
-
-## Accesses
-* Github - https://github.com/sign-in-canada/
-* Team Sharepoint - https://056gc.sharepoint.com/sites/DigitalIdentity-Identitnumrique
-* SIC mailing lists: [Signin-AuthentiCanada-Ops@tbs-sct.gc.ca](mailto:Signin-AuthentiCanada-Ops@tbs-sct.gc.ca) and SICT@tbs-sct.gc.ca
-* TBS -pc account (to manage our [Azure subscription](https://techcommunity.microsoft.com/t5/azure/understanding-azure-account-subscription-and-directory/m-p/34800))
-* Azure DevOps
-* Miro
-* Slack
-* MS Teams chat
-* OCIO DL
-
-
 ## How to start developing
 - Launch a dev environment using [DevTest Labs](https://azure.microsoft.com/en-ca/products/devtest-lab)
 - Update network security group to add your personal IP address with port 22 connectivity i.e. SSH
